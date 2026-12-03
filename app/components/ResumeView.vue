@@ -56,6 +56,20 @@ const jsonLd = computed(() => ({
   },
 }))
 
+useSeoMeta({
+  ogType: 'profile',
+  ogSiteName: person.name,
+  ogLocale: 'ru_RU',
+  ogTitle: () => `${person.name} — ${title.value}`,
+  ogDescription: () => summary.value,
+  ogUrl: `${config.public.siteUrl}${useRoute().path}`,
+  ogImage: `${config.public.siteUrl}/og.png`,
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
+  ogImageAlt: `${person.name}, Frontend Developer`,
+  twitterCard: 'summary_large_image',
+})
+
 useHead({
   script: [{ type: 'application/ld+json', innerHTML: () => JSON.stringify(jsonLd.value) }],
   link: [{ rel: 'alternate', type: 'text/markdown', href: '/resume.md' }],
