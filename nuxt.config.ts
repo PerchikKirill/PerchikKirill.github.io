@@ -1,6 +1,8 @@
 import tailwindcss from '@tailwindcss/vite'
 import { variantIds } from './app/data/variants'
 
+const metrikaId = '114864409'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   modules: ['@nuxt/fonts'],
@@ -11,11 +13,14 @@ export default defineNuxtConfig({
     modules: ['nuxt-yandex-metrika'],
     app: {
       head: {
-        script: [{ innerHTML: 'window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=Date.now();' }],
+        script: [
+          { innerHTML: `try{var q=location.search;if(/[?&]nometrika/.test(q))localStorage.setItem('nometrika','1');if(/[?&]metrika/.test(q))localStorage.removeItem('nometrika');if(localStorage.getItem('nometrika'))window.disableYaCounter${metrikaId}=true}catch(e){}` },
+          { innerHTML: 'window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=Date.now();' },
+        ],
       },
     },
     yandexMetrika: {
-      id: '114864409',
+      id: metrikaId,
       options: {
         clickmap: true,
         accurateTrackBounce: true,
