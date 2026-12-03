@@ -1,0 +1,60 @@
+/* Lib */
+@import "tailwindcss";
+@import "./theme.css";
+
+/* Modules */
+@import "./adaptive.css";
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    color-scheme: light;
+    font-size: 16px;
+
+    @variant tablet { font-size: calc(16 / 768 * 100vw); }
+    @variant mobile { font-size: calc(16 / 375 * 100vw); }
+  }
+
+  body {
+    @apply bg-page font-primary text-black text-16 leading-[1.55];
+  }
+}
+
+@layer components {
+  .panel,
+  .card {
+    @apply rounded-[30px] bg-white tablet:rounded-[26px] mobile:rounded-[20px];
+  }
+
+  .card {
+    @apply p-8.5 tablet:px-6 tablet:py-7 mobile:px-4 mobile:py-5;
+  }
+
+  .section-label {
+    @apply mb-3.5 inline-block rounded-[8px] bg-page px-2.5 py-1.5 text-13 font-normal text-soft;
+  }
+
+  .tag {
+    @apply rounded-[7px] bg-accent-soft px-2 py-0.5 text-15 leading-[23px] text-accent mobile:text-13 mobile:leading-5;
+  }
+
+  .tag-dark {
+    @apply bg-black text-white;
+  }
+
+  .bullets > li {
+    @apply relative mb-2 pl-4 text-16 leading-6 mobile:text-14 mobile:leading-[21px];
+  }
+
+  .bullets > li::before {
+    @apply absolute top-2 left-px size-[5px] rounded-full bg-accent content-[''];
+  }
+
+  .contact-link {
+    @apply rounded-[6px] transition-colors duration-200 hover:text-accent focus-visible:text-accent focus-visible:outline-none;
+  }
+
+  .site-pill {
+    @apply rounded-full bg-page px-3 py-px text-15 font-normal text-link transition-colors duration-200 hover:bg-accent-soft hover:text-accent;
+  }
+}

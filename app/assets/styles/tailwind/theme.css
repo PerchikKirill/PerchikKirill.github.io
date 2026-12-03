@@ -1,0 +1,37 @@
+@theme {
+  --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --text-*: initial;
+  --text-12: 12px;
+  --text-12_5: 12.5px;
+  --text-13: 13px;
+  --text-13_5: 13.5px;
+  --text-14: 14px;
+  --text-15: 15px;
+  --text-16: 16px;
+  --text-18: 18px;
+  --text-20: 20px;
+  --text-22: 22px;
+  --text-26: 26px;
+  --text-30: 30px;
+  --text-32: 32px;
+  --text-36: 36px;
+  --text-40: 40px;
+
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #111111;
+  --color-page: #efefef;
+  --color-line: #e6e6e6;
+  --color-muted: #8a8a8a;
+  --color-soft: #4a4a4a;
+  --color-contact: #707070;
+  --color-accent: #d35ae6;
+  --color-accent-soft: #fbe9fd;
+  --color-link: #2563eb;
+  --color-status: #22c55e;
+
+  --color-brand: #107fd1;
+  --color-brand-soft: #29b6f62e;
+  --color-brand-soft-hover: #29b6f64f;
+}

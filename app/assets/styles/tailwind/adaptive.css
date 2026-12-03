@@ -1,0 +1,2 @@
+@custom-variant tablet (@media (max-width: 860px));
+@custom-variant mobile (@media (max-width: 640px));
