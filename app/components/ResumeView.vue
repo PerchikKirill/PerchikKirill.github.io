@@ -159,11 +159,14 @@ useHead({
       <ul class="bullets">
         <li v-for="f in person.facts" :key="f">{{ f }}</li>
       </ul>
+      <hr class="my-4.5 border-0 border-t border-line print:hidden">
+      <div class="flex flex-col items-start gap-1 text-14 text-muted print:hidden">
+        <span>
+          Текстовая версия резюме:
+          <a class="contact-link text-soft underline underline-offset-3" href="/resume.md">{{ siteHost }}/resume.md</a>
+        </span>
+        <NuxtLink class="contact-link text-soft underline underline-offset-3" to="/privacy/">Политика обработки данных</NuxtLink>
+      </div>
     </section>
-
-    <footer class="panel flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5.5 py-3.5 text-14 text-muted print:hidden mobile:flex-col mobile:items-start mobile:px-4 mobile:py-3">
-      <span>Текстовая версия резюме</span>
-      <a class="contact-link text-soft underline underline-offset-3" href="/resume.md">{{ siteHost }}/resume.md</a>
-    </footer>
   </main>
 </template>

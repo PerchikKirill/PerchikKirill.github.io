@@ -17,7 +17,6 @@ export default defineNuxtConfig({
     yandexMetrika: {
       id: '114863764',
       options: {
-        webvisor: true,
         clickmap: true,
         accurateTrackBounce: true,
         trackLinks: true,
@@ -50,7 +49,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: false,
-      routes: ['/', '/resume.md', '/llms.txt', ...variantIds.map(id => `/r/${id}/`)],
+      routes: ['/', '/privacy/', '/resume.md', '/llms.txt', ...variantIds.map(id => `/r/${id}/`)],
     },
   },
 })

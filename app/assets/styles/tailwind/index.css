@@ -21,13 +21,8 @@
 }
 
 @layer components {
-  .panel,
   .card {
-    @apply rounded-[30px] bg-white tablet:rounded-[26px] mobile:rounded-[20px];
-  }
-
-  .card {
-    @apply p-8.5 tablet:px-6 tablet:py-7 mobile:px-4 mobile:py-5;
+    @apply rounded-[30px] bg-white p-8.5 tablet:rounded-[26px] tablet:px-6 tablet:py-7 mobile:rounded-[20px] mobile:px-4 mobile:py-5;
   }
 
   .section-label {
