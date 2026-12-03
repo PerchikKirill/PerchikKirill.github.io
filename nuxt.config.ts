@@ -15,7 +15,7 @@ export default defineNuxtConfig({
       },
     },
     yandexMetrika: {
-      id: '114863764',
+      id: '114864409',
       options: {
         clickmap: true,
         accurateTrackBounce: true,
