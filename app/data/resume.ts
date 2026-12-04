@@ -34,7 +34,7 @@ export const person = {
   phoneHref: '+79881130717',
   telegram: 'uhojenniy',
   summary:
-    'Разрабатываю веб-приложения с 2021 года. Специализируюсь на Vue 3 и Nuxt 4, есть коммерческий опыт с React и Next.js. Строю архитектуру по FSD, проектирую data-слои на TanStack Query, запускаю собственные продукты и участвую в проектах федерального уровня.',
+    'Frontend-разработчик с 2021 года: Vue 3, Nuxt 4, TypeScript, коммерческий опыт с React и Next.js. Вывел проект с отставанием в 3 месяца в релиз за 1,5 месяца, мигрирую проекты с Nuxt 2 на Nuxt 3/4. Как co-founder запустил Referof: MVP за 2–3 недели, более 30 000 пользователей.', // typograf-off
   facts: [
     'Коммерческий опыт с марта 2021 года (5+ лет)',
     'Архитектурные решения, code review и менторство',
@@ -47,14 +47,14 @@ export const aiNote =
   'Использую AI для ускорения написания кода с последующим ревью, прототипирования, генерации тестов, поиска багов и уязвимостей.'
 
 export const skills: SkillGroup[] = [
-  { id: 'core', title: 'Основной стек', primary: 3, items: ['Vue 3', 'Nuxt 3/4', 'TypeScript', 'React', 'Next.js'] },
-  { id: 'data', title: 'State/Data', items: ['Pinia', 'TanStack Query v5', 'VueUse', 'GraphQL', 'REST API', 'gRPC'] },
-  { id: 'style', title: 'Стилизация', items: ['Tailwind CSS', 'SCSS', 'CSS Modules', 'postcss-pxtorem'] },
+  { id: 'core', title: 'Основной стек', primary: 3, items: ['Vue 3', 'Nuxt 3/4', 'TypeScript', 'JavaScript', 'React', 'Next.js'] },
+  { id: 'data', title: 'State/Data', items: ['Pinia', 'TanStack Query v5', 'VueUse', 'GraphQL', 'REST API', 'WebSockets'] },
+  { id: 'style', title: 'Стилизация', items: ['HTML5', 'CSS3', 'Tailwind CSS', 'SCSS', 'CSS Modules', 'postcss-pxtorem'] },
   { id: 'anim', title: 'Анимация / UI', items: ['GSAP', 'Lenis', 'Splide', 'Swiper'] },
   { id: 'forms', title: 'Формы и валидация', items: ['Vee-Validate', 'Yup', 'Zod', 'Maska'] },
-  { id: 'arch', title: 'Архитектура', items: ['FSD', 'Nuxt Layers', 'DDD'] },
+  { id: 'arch', title: 'Архитектура', items: ['FSD', 'Nuxt Layers', 'SSR/SSG'] },
   { id: 'infra', title: 'Инфраструктура', items: ['Docker', 'Traefik', 'CI/CD', 'Vercel', 'Vite', 'pnpm', 'Git'] },
-  { id: 'misc', title: 'Интеграции / Прочее', items: ['Vitest', 'Yandex Maps API', 'postMessage API', 'WebSockets', 'WAX / Anchor', 'Figma'] },
+  { id: 'misc', title: 'Интеграции / Прочее', items: ['Vitest', 'Yandex Maps API', 'postMessage API', 'WAX / Anchor', 'Figma'] },
   { id: 'ai', title: 'AI-инструменты', note: aiNote, items: ['Claude Code', 'Codex', 'MCP', 'Skills', 'Sub-Agents'] },
 ]
 
@@ -71,11 +71,11 @@ export const jobs: Job[] = [
       {
         title: 'Стабилизация проектов с отставанием от сроков',
         items: [
+          'Кейс: проект отставал от графика на 3 месяца, в прежнем темпе работы оставалось ещё на 4. Провёл аудит, стабилизировал кодовую базу и выстроил процесс; вместе с командой нарастили темп и выпустили релиз за 1,5 месяца.',
           'Подключался к проектам с сорванными сроками и нестабильной разработкой. Задача — довести продукт до релиза и выстроить устойчивый процесс.',
           'Проводил аудит кодовой базы и архитектуры: находил технический долг, который тормозил разработку, и составлял план исправлений по приоритетам.',
           'Перестраивал процесс разработки: декомпозиция задач, приоритизация бэклога, обязательный code review, единые стандарты кода.',
           'Выбирал и обосновывал технологический стек. Мигрировал проекты с Nuxt 2 на Nuxt 3/4 и с Vue 2 на Vue 3 поэтапно, без остановки разработки.', // typograf-off
-          'Кейс: проект отставал от графика на 3 месяца, в прежнем темпе работы оставалось ещё на 4. Провёл аудит, стабилизировал кодовую базу и выстроил процесс; вместе с командой нарастили темп и выпустили релиз за 1,5 месяца.',
         ],
       },
       {

@@ -34,7 +34,7 @@ const productList = computed<Job[]>(() => ordered(products, jobOrder.value))
 const jobBlocks = computed(() => {
   const blocks = [
     { id: 'experience', heading: 'Опыт работы', items: jobList.value },
-    { id: 'products', heading: 'Собственные продукты', items: productList.value },
+    { id: 'products', heading: 'Собственные продукты, параллельно с работой', items: productList.value },
   ]
   return productsFirst.value ? blocks.reverse() : blocks
 })
