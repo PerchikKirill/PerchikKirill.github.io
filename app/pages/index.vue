@@ -2,7 +2,7 @@
 import { person } from '~/data/resume'
 
 useSeoMeta({
-  title: `${person.name} — Frontend Developer (Vue 3, Nuxt 4, React)`,
+  title: `${person.name} — ${person.title}`,
   description: person.summary,
 })
 </script>
