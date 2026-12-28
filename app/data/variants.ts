@@ -12,17 +12,17 @@ export const variants: Record<string, Variant> = {
     skillOrder: ['core', 'arch', 'data', 'forms'],
     jobOrder: ['voronka', 'referof'],
     focus: [
-      'Nuxt 4 в продакшене: SSR, Nuxt Layers, FSD, TanStack Query v5 вместо самописных сторов для серверных данных.',
+      'Vue/Nuxt: поэтапные миграции, Nuxt Layers, FSD и работа с серверными данными через TanStack Query v5.',
       'Архитектура, которую можно передать команде: единые стандарты, code review, онбординг новых разработчиков.',
     ],
   },
   '938v': {
-    title: 'Frontend / Fullstack Developer · TypeScript, Vue, React',
+    title: 'Frontend Developer · TypeScript, Vue, React',
     skillOrder: ['core', 'data', 'infra', 'forms'],
     jobOrder: ['voronka', 'div'],
     focus: [
-      'Платёжные интеграции: BNPL-сервис «Долями», вебхуки, маппинг статусов оплаты.',
-      'Строгая типизация на границе клиент–сервер: data-слой на TanStack Query v5 с единым источником типов.',
+      'Платёжные интеграции: BNPL-сервис «Долями», обработка состояний и статусов оплаты на клиенте.',
+      'Слой работы с API на TanStack Query v5: типизация, фабрика ключей запросов и кэширование.',
       'Многошаговые формы с валидацией (Vee-Validate, Yup, Zod).',
     ],
   },
@@ -31,16 +31,16 @@ export const variants: Record<string, Variant> = {
     skillOrder: ['core', 'anim', 'style', 'data'],
     jobOrder: ['museum', 'div'],
     focus: [
-      'Next.js-интерфейс выставки в Музее Победы: 21 000+ документов на клиенте, работа 24/7 без утечек памяти.',
+      'Разрабатывал Next.js-интерфейсы информационных терминалов для экспозиции «Путь к Победе» в команде «МассПроект» × Grata Adv.',
       'SEO, real-time обновления и сложная анимация (GSAP, Lenis) на крупном маркетплейсе.',
     ],
   },
   'gr0y': {
-    title: 'Senior Frontend Developer / Team Lead · Vue, Nuxt, React',
+    title: 'Senior Frontend Developer · Vue, Nuxt, React',
     skillOrder: ['core', 'arch', 'anim', 'infra'],
     jobOrder: ['div', 'referof'],
     focus: [
-      'Вытаскиваю просроченные проекты: аудит кода, план исправлений, процесс с обязательным code review.',
+      'Работал с проектами с сорванными сроками: аудит кода, план исправлений, декомпозиция задач и code review.',
       'Технические собеседования, менторство и онбординг разработчиков.',
     ],
   },

@@ -19,6 +19,7 @@ defineProps<{ heading: string, headingId: string, items: Job[] }>()
         <a v-if="job.link" class="site-pill ml-1.5" :href="job.link">{{ job.link.replace('https://', '') }}</a>
       </h3>
       <p class="mt-0.5 mb-4 text-15 text-muted mobile:text-13">{{ job.role }}</p>
+      <p v-if="job.intro" class="mb-3 text-16 leading-6 mobile:text-14 mobile:leading-[21px]">{{ job.intro }}</p>
       <div v-for="(g, i) in job.groups" :key="i">
         <h4 v-if="g.title" class="mt-4 mb-1.5 text-15 font-medium mobile:text-13">{{ g.title }}</h4>
         <ul class="bullets">
