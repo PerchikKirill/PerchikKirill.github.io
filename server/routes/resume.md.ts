@@ -3,6 +3,7 @@ import type { Job } from '../../app/data/resume'
 
 function job(j: Job): string {
   const lines = [`### ${j.company}`, `${j.role} · ${j.period}${j.link ? ` · ${j.link}` : ''}`, '']
+  if (j.intro) lines.push(j.intro, '')
   for (const g of j.groups) {
     if (g.title) lines.push(`**${g.title}**`, '')
     for (const i of g.items) lines.push(`- ${i}`)
